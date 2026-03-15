@@ -1,0 +1,91 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "TSB Tech Hub",
+   LoadingTitle = "Loading Scripts...",
+   LoadingSubtitle = "by Gemini",
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = "TSB_Techs",
+      FileName = "Config"
+   },
+   KeySystem = false 
+})
+
+local TechTab = Window:CreateTab("Techs", 4483362458)
+
+-- 1. K1ng Tech (Script: jnkie.../download)
+TechTab:CreateButton({
+   Name = "K1ng Tech",
+   Callback = function()
+       local key = "91d0a75b-b5bd-4517-90c9-9a59aff80273"
+       setclipboard(key)
+       
+       Rayfield:Notify({
+          Title = "Key Copied!",
+          Content = "Key: " .. key .. " (Check Clipboard)",
+          Duration = 10,
+          Image = 4483362458,
+       })
+       
+       loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/db1e974cdf7fab0c8fc113c38350c94ed7d7466d617bb372e44f6acdd5fce0ea/download"))()
+   end,
+})
+
+TechTab:CreateSection("Other Techs")
+
+-- 2. Loop Dash (Script: jnkie.../download - different endpoint)
+TechTab:CreateButton({
+   Name = "Loop Dash",
+   Callback = function()
+       loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/28513f51c0ca2c03d4d7d94f59215d13ce1a2a470bf187f0a685b58ccb4dae98/download"))()
+   end,
+})
+
+-- 3. Lix Tech (Script: dinhthanhtuankiet.../aca40cf1f24c92f1)
+TechTab:CreateButton({
+   Name = "Lix Tech",
+   Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/dinhthanhtuankiet1762009-sudo/Js/refs/heads/main/aca40cf1f24c92f1.lua.txt"))()
+   end,
+})
+
+-- 4. Akira Tech (Script: officialakira.../akira%20tech)
+TechTab:CreateButton({
+   Name = "Akira Tech",
+   Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/officialakira/Akira-Hub/refs/heads/main/akira%20tech.lua"))()
+   end,
+})
+
+-- 5. Dripz Tech (Script: dinhthanhtuankiet.../abd629cbf15379ff)
+TechTab:CreateButton({
+   Name = "Dripz Tech",
+   Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/dinhthanhtuankiet1762009-sudo/Js/refs/heads/main/abd629cbf15379ff.lua"))()
+   end,
+})
+
+-- 6. Supa Tech (Script: rawscripts.net.../Supa-tech-v2)
+TechTab:CreateButton({
+   Name = "Supa Tech",
+   Callback = function()
+       loadstring(game:HttpGet("https://rawscripts.net/raw/The-Strongest-Battlegrounds-Supa-tech-v2-77454"))()
+   end,
+})
+
+-- 7. BoomyLethal Tech (Script: Defy-cloud.../BoomyLethal)
+TechTab:CreateButton({
+   Name = "BoomyLethal Tech",
+   Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/Defy-cloud/The-Strongest-Battlegrounds/refs/heads/main/BoomyLethal"))() 
+   end,
+})
+
+-- 8. Kiba Tech (Script: Defy-cloud.../KibaTech)
+TechTab:CreateButton({
+   Name = "Kiba Tech",
+   Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/Defy-cloud/The-Strongest-Battlegrounds/refs/heads/main/KibaTech"))()
+   end,
+})
